@@ -1,0 +1,156 @@
+/*
+ Theme Name:   TTF Projects Child
+ Theme URI:    https://example.com/
+ Description:  Child theme for Twenty Twenty-Five for Projects CPT test task.
+ Author:       Elya Tumanova
+ Template:     twentytwentyfive
+ Version:      1.0.0
+ Text Domain:  ttf-projects-child
+*/
+
+/* CSS-переменные */
+:root {
+    --color-primary: #111827;
+    --color-accent: #2563eb;
+    --card-radius: 14px;
+    --card-gap: 24px;
+    --card-padding: 20px;
+}
+
+/* Базовая сетка проектов */
+.projects-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 16px;
+}
+
+.projects-page__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.projects-page__title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.projects-page__sort {
+    margin-left: auto;
+}
+
+.projects-page__sort select {
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid #e5e7eb;
+    font-size: 0.95rem;
+}
+
+/* Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--card-gap);
+}
+
+/* Карточка проекта */
+.project-card {
+    border-radius: var(--card-radius);
+    border: 1px solid #e5e7eb;
+    padding: var(--card-padding);
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.project-card__thumb {
+    border-radius: calc(var(--card-radius) - 4px);
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+.project-card__thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.project-card__title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 8px;
+}
+
+.project-card__title a {
+    text-decoration: none;
+    color: var(--color-primary);
+}
+
+.project-card__title a:hover {
+    color: var(--color-accent);
+}
+
+.project-card__meta {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.project-card__price {
+    margin-top: auto;
+    font-weight: 600;
+    color: var(--color-accent);
+}
+
+/* Single project */
+.single-project {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 16px;
+}
+
+.single-project__title {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.single-project__meta {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+.single-project__section {
+    margin-bottom: 24px;
+}
+
+.single-project__label {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.single-project__gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.single-project__gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Простая заглушка при отсутствии проектов */
+.projects-empty {
+    font-style: italic;
+    color: #6b7280;
+    padding: 8px 0;
+}

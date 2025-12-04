@@ -1,0 +1,49 @@
+/* Desktop: min-width 1400px */
+@media (min-width: 1400px) {
+    .projects-page {
+        max-width: 1300px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Tablet: max-width 991px */
+@media (max-width: 991px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .single-project__gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .projects-page__header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .projects-page__sort {
+        margin-left: 0;
+    }
+}
+
+/* Mobile: max-width 480px */
+@media (max-width: 480px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .single-project__gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-page {
+        padding: 24px 12px;
+    }
+
+    .projects-page__title {
+        font-size: 1.5rem;
+    }
+}

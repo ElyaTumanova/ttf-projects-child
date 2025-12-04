@@ -1,0 +1,42 @@
+{
+  "key": "group_project_fields",
+  "title": "Поля проекта",
+  "fields": [
+    {
+      "key": "field_project_cost",
+      "label": "Стоимость",
+      "name": "cost",
+      "type": "number"
+    },
+    {
+      "key": "field_project_gallery",
+      "label": "Галерея проекта",
+      "name": "gallery",
+      "type": "gallery"
+    },
+    {
+      "key": "field_project_additional_description",
+      "label": "Дополнительное описание",
+      "name": "additional_description",
+      "type": "wysiwyg"
+    },
+    {
+      "key": "field_project_development_time",
+      "label": "Время разработки",
+      "name": "development_time",
+      "type": "text"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "projects"
+      }
+    ]
+  ],
+  "position": "normal",
+  "style": "default",
+  "active": true
+}
