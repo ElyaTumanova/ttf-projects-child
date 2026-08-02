@@ -6,25 +6,103 @@
       "key": "field_project_cost",
       "label": "Стоимость",
       "name": "cost",
-      "type": "number"
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "default_value": 0,
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "min": "",
+      "max": "",
+      "step": ""
     },
     {
-      "key": "field_project_gallery",
-      "label": "Галерея проекта",
-      "name": "gallery",
-      "type": "gallery"
+      "key": "field_project_image",
+      "label": "Изображение проекта",
+      "name": "project_image",
+      "type": "image",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "array",
+      "preview_size": "medium",
+      "library": "all",
+      "min_width": "",
+      "min_height": "",
+      "min_size": "",
+      "max_width": "",
+      "max_height": "",
+      "max_size": "",
+      "mime_types": ""
     },
     {
       "key": "field_project_additional_description",
       "label": "Дополнительное описание",
       "name": "additional_description",
-      "type": "wysiwyg"
+      "type": "wysiwyg",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "<p>Добавьте дополнительное описание проекта: задачи, решения, особенности и результат.</p>",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 1,
+      "delay": 0
     },
     {
       "key": "field_project_development_time",
       "label": "Время разработки",
       "name": "development_time",
-      "type": "text"
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "2–4 недели",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "maxlength": ""
+    },
+    {
+      "key": "field_completed",
+      "label": "Проект завершён",
+      "name": "project_completed",
+      "type": "true_false",
+      "instructions": "Отметь, если проект уже завершён",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "message": "Да, проект завершён",
+      "default_value": 0,
+      "ui": 1,
+      "ui_on_text": "Да",
+      "ui_off_text": "Нет"
     }
   ],
   "location": [
@@ -36,7 +114,13 @@
       }
     ]
   ],
+  "menu_order": 0,
   "position": "normal",
   "style": "default",
-  "active": true
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
 }

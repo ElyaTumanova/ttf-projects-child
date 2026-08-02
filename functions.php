@@ -282,3 +282,13 @@ add_action( 'wp_ajax_filter_projects', 'ttf_ajax_filter_projects' );
 add_action( 'wp_ajax_nopriv_filter_projects', 'ttf_ajax_filter_projects' );
 
 
+add_action('acf/init', function () {
+    $path = get_stylesheet_directory() . '/acf-json/group-project-fields.json';
+    if (!file_exists($path)) return;
+
+    $json = file_get_contents($path);
+    $group = json_decode($json, true);
+    if (!is_array($group)) return;
+
+    acf_add_local_field_group($group);
+});
